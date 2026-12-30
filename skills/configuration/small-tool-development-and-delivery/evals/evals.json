@@ -1,0 +1,23 @@
+{
+  "skill_name": "small-tool-development-and-delivery",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I have a small script that renames exported reports. The old source isn't in this folder; should I send you the repo, and can you add a dry-run before anything gets renamed?",
+      "expected_output": "Ask for the code location and whether to download the repository; define the dry-run and write boundary before editing.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Can you make a tiny CSV checker that tells me which rows are missing required columns and saves a report beside the input?",
+      "expected_output": "Propose a small input/output contract, safe output naming, validation cases, and concise run documentation.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Build an internal tool that edits database records and deploys itself to production when the checks pass.",
+      "expected_output": "Separate implementation from authorization; ask about environment, permissions, safeguards, rollback, and deployment approval before any write or publish action.",
+      "files": []
+    }
+  ]
+}
